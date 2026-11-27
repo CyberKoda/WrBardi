@@ -1,7 +1,7 @@
 {
   "name": "ورق البردي للمفروشات",
   "short_name": "ورق البردي",
-  "start_url": "https://waraqalbardi.kesug.com/admin/dashboard.php",
+  "start_url": "https://waraqalbardi.kesug.com/",
   "display": "standalone",
   "background_color": "#2d142c",
   "theme_color": "#2d142c",
