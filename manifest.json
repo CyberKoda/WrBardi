@@ -1,19 +1,19 @@
 {
   "name": "ورق البردي للمفروشات",
   "short_name": "ورق البردي",
-  "start_url": "index.php",
+  "start_url": "https://waraqalbardi.kesug.com/admin/dashboard.php",
   "display": "standalone",
   "background_color": "#2d142c",
   "theme_color": "#2d142c",
   "icons": [
     {
-      "src": "assets/img/app-icon.png",
+      "src": "https://cyberkoda.github.io/WrBardi/app-icon_192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "assets/img/app-icon.png",
+      "src": "https://cyberkoda.github.io/WrBardi/app-icon.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
